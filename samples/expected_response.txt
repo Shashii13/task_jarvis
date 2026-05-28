@@ -1,0 +1,6 @@
+Input audio (suggested): "I renewed my plan but my dashboard is blank after login. What should I do?"
+
+Expected assistant response:
+"I can help with that. This is commonly a stale cache issue after plan migration.
+Please hard refresh with Cmd+Shift+R, then sign out and sign back in once.
+If the blank page continues, I will escalate a priority UI ticket for your account."
